@@ -40,7 +40,7 @@ This route handles messages.
 
 ## Validation
 
-This layer is 
+
 
 ## Services
 
