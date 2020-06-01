@@ -10,31 +10,31 @@ This layer management the authentication. The api use basic authentication and a
 This layer management the endpoints. This is modular, each endpoint is independent. We have next endpoints
 ### `/api/auth`
 
-This route handles authentication. [See more](/components/auth).
+This route handles authentication. [See more](hyfi06/platzi-master-end-game-backend/components/auth).
 
 ### `/api/users`
 
-This route handles users. [See more](/components/users).
+This route handles users. [See more](hyfi06/platzi-master-end-game-backend/components/users).
 
 ### `/api/exams`
 
-This route handles enables medical exams. [See more](/components/exams).
+This route handles enables medical exams. [See more](hyfi06/platzi-master-end-game-backend/components/exams).
 
 ### `/api/orders`
 
-This route handles patients orders. [See more](/components/orders).
+This route handles patients orders. [See more](hyfi06/platzi-master-end-game-backend/components/orders).
 
 ### `/api/results`
 
-This route handles results of test. [See more](/components/results).
+This route handles results of test. [See more](hyfi06/platzi-master-end-game-backend/components/results).
 
 ### `/api/pdfs`
 
-This route handles test results pdf. [See more](/components/pdfs).
+This route handles test results pdf. [See more](hyfi06/platzi-master-end-game-backend/components/pdfs).
 
 ### `/api/messages`
 
-This route handles messages. [See more](/components/messages).
+This route handles messages. [See more](hyfi06/platzi-master-end-game-backend/components/messages).
 
 
 ## Validation
