@@ -6,9 +6,6 @@ Welcome to the platzi-master-end-game-backend wiki!
 
 ## [License](https://github.com/hyfi06/platzi-master-end-game-backend/blob/master/LICENSE)
 
-
-## Authors
-
 ## Authors
 
 - **Alexis Araujo** - [@ealexisaraujo](https://github.com/ealexisaraujo)
