@@ -7,7 +7,7 @@ This layer management the authentication. The api use basic authentication and a
 
 ## Routes
 
-This layer management the endpoints. This is modular, each endpoint is independent. It have next endpoints
+This layer management the endpoints. This is modular, each endpoint is independent. Allowed routes are:
 
 ### `/api/auth`
 
@@ -39,6 +39,8 @@ This route handles messages.
 
 
 ## Validation
+
+This layer is 
 
 ## Services
 
