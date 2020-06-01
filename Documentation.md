@@ -4,7 +4,7 @@
 
 ## [Stack](https://github.com/hyfi06/platzi-master-end-game-backend/wiki/Stack)
 
-## [Reference]
+## Reference
 
 - [Authentication](https://github.com/hyfi06/platzi-master-end-game-backend/tree/master/components/auth)
 - [Users](https://github.com/hyfi06/platzi-master-end-game-backend/tree/master/components/users)
