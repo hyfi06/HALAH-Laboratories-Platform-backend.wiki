@@ -46,4 +46,8 @@ Mongoose and boom are libraries that are used to validate schemas and handle err
 
 ## Services
 
+The structure of the files respected the principle of sole responsability.
+
+This design pattern that is scalable and optimized
+
 ## Data
