@@ -9,8 +9,10 @@ Welcome to the platzi-master-end-game-backend wiki!
 
 ## Authors
 
-- [Alexis Araujo](https://github.com/ealexisaraujo)
-- [Alberto Camarena](https://github.com/Alberthor47)
-- [Luis Flores](https://github.com/luisflorescode)
-- [Humberto López](https://github.com/HumbertoMLL)
-- [Héctor Olvera](https://github.com/hyfi06)
+## Authors
+
+- **Alexis Araujo** - [@ealexisaraujo](https://github.com/ealexisaraujo)
+- **Alberto Camarena** - [@Alberthor47](https://github.com/Alberthor47)
+- **Luis Flores** - [@luisflorescode](https://github.com/luisflorescode)
+- **Humberto López** - [HumbertoMLL](https://github.com/humbertomll)
+- **Héctor Olvera** - [@hyfi06](https://github.com/hyfi06)
