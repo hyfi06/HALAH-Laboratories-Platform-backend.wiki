@@ -51,3 +51,7 @@ The structure of the files respected the principle of sole responsability.
 This design pattern that is scalable and optimized
 
 ## Data
+
+We are using **Mongo Atlas** cloud as a one as single layer to optimized and is scalable.
+
+**Sentry** used capture all our errors.
