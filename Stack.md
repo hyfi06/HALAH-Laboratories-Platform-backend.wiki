@@ -14,7 +14,7 @@
 
 ## Errors
 
--Sentry
+- Sentry
 
 ## Mail
 
