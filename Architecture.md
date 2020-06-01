@@ -40,7 +40,9 @@ This route handles messages.
 
 ## Validation
 
+### Boom and Mongoose
 
+Mongoose and boom are libraries that are used to validate schemas and handle errors.
 
 ## Services
 
